@@ -1,0 +1,142 @@
+/* ligth grey #F7F7F7 Sky Blue – #00AEEF Navy Blue – #0057B8 White – #FFFFFF */
+.signUp {
+    background: linear-gradient(260deg, #5CB0B6, #5CB0B6);
+    width: 100%;
+    height: 40rem;
+    display: flex;
+    flex-direction: column;   /* 🔥 IMPORTANT */
+}
+
+.display{
+  display: flex;
+  margin-top: 10rem;
+}
+.signUp h2 {
+    font-size: 2.3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #FFFFFF; /* White color for the heading */
+    margin: 1.5rem;
+}
+.signUp h2 span{
+  font-size: 2.5rem;
+  color: #333333;
+  text-decoration: underline;
+}
+.h2{
+    font-size: 2.3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+    color: #FFFFFF; /* White color for the heading */
+    margin: 1.5rem;
+}
+aside {
+  background: #333333;
+  position: fixed;       /* Sidebar fixed on screen */
+  top: 0;                /* top se start */
+  left: 0;               /* left edge se chipka hua */
+  height: 100vh;         /* Full viewport height */
+  width: 300px;          /* Sidebar width */
+  color: #fff;           /* text color */
+  padding: 2rem 1rem;    /* inner spacing */
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1); /* subtle shadow */
+  z-index: 1000;         /* always on top */
+}
+.h2  span{
+   font-size: 2.5rem;
+  text-decoration: underline;
+}
+.left{
+  margin-top: -8rem;
+  margin-left: 4rem;
+  width: 45rem;
+  height: 25rem;
+  display: flex;
+  background-color: #FFFFFF;
+  border-radius:20px ;
+}
+.left h2{
+  font-size: 3rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600; 
+    color: #333333;
+}
+.left p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600; 
+    color: #F7F7F7;
+    background-color: #333333;
+    border-radius: 20px;
+    padding: 1rem;
+}
+
+.left .text{
+  margin: 2rem;
+}
+.left img {
+  overflow: hidden;
+  background: #333333 ;
+  border-radius: 20px 0px 0px 20px;
+}
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top:-9rem ;
+  margin-left: 2rem;
+  border-radius: 20px;
+}
+/* .left .text{
+  background: radial-gradient(#00AEEF,#FFFFFF,#FFFFFF);
+} */
+form button {
+  padding: 10px;
+  font-size: 1.5rem;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background-color: #333333;
+  color: #FFFFFF;
+}
+.right form {
+  display: flex;
+  flex-direction: column;  /* vertical stack */
+  gap: 1rem;               /* space between elements */
+  width: 25rem;
+  max-width: 28rem;
+  padding: 2rem;
+  background-color: #FFFFFF; /* white background */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.right form h2 {
+  color: #333333;         /* navy blue heading */
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.right form input,
+.right form select {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  background-color: #333333; /* input background */
+  color: #FFFFFF;            /* input text */
+  transition: all 0.3s ease;
+}
+
+.right form input::placeholder {
+  color: rgba(255,255,255,0.7); /* slightly lighter placeholder */
+}
+
+.right form select {
+  cursor: pointer;
+}
+
+.right form input:focus,
+.right form select:focus {
+  box-shadow: 0 0 0 3px rgba(0, 174, 239, 0.3); /* subtle focus glow */
+} 
